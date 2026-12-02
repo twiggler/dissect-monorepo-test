@@ -33,7 +33,7 @@ class _c_qnx4(__cs__.cstruct):
         xtnt_blk: _c_qnx4.uint32
         xtnt_size: _c_qnx4.uint32
         @overload
-        def __init__(self, xtnt_blk: _c_qnx4.uint32 | None = ..., xtnt_size: _c_qnx4.uint32 | None = ...): ...
+        def __init__(self, /, xtnt_blk: _c_qnx4.uint32 | None = ..., xtnt_size: _c_qnx4.uint32 | None = ...): ...
         @overload
         def __init__(self, fh: bytes | memoryview | bytearray | BinaryIO, /): ...
 
@@ -62,6 +62,7 @@ class _c_qnx4(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             di_fname: __cs__.CharArray | None = ...,
             di_size: _c_qnx4.uint32 | None = ...,
             di_first_xtnt: _c_qnx4.qnx4_xtnt_t | None = ...,
@@ -92,6 +93,7 @@ class _c_qnx4(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             dl_fname: __cs__.CharArray | None = ...,
             dl_inode_blk: _c_qnx4.uint32 | None = ...,
             dl_inode_ndx: _c_qnx4.uint8 | None = ...,
@@ -110,6 +112,7 @@ class _c_qnx4(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             lfn_unk0: _c_qnx4.uint32 | None = ...,
             lfn_unk1: _c_qnx4.uint8 | None = ...,
             lfn_unk2: _c_qnx4.uint8 | None = ...,
@@ -124,26 +127,19 @@ class _c_qnx4(__cs__.cstruct):
         xblk_num_xtnts: _c_qnx4.uint8
         xblk_spare: __cs__.Array[_c_qnx4.uint8]
         xblk_num_blocks: _c_qnx4.uint32
-        class qnx4_xtnt_t(__cs__.Structure):
-            xtnt_blk: _c_qnx4.uint32
-            xtnt_size: _c_qnx4.uint32
-            @overload
-            def __init__(self, xtnt_blk: _c_qnx4.uint32 | None = ..., xtnt_size: _c_qnx4.uint32 | None = ...): ...
-            @overload
-            def __init__(self, fh: bytes | memoryview | bytearray | BinaryIO, /): ...
-
-        xblk_xtnts: __cs__.Array[qnx4_xtnt_t]
+        xblk_xtnts: __cs__.Array[_c_qnx4.qnx4_xtnt_t]
         xblk_signature: __cs__.CharArray
         xblk_first_xtnt: _c_qnx4.qnx4_xtnt_t
         @overload
         def __init__(
             self,
+            /,
             xblk_next_xblk: _c_qnx4.uint32 | None = ...,
             xblk_prev_xblk: _c_qnx4.uint32 | None = ...,
             xblk_num_xtnts: _c_qnx4.uint8 | None = ...,
             xblk_spare: __cs__.Array[_c_qnx4.uint8] | None = ...,
             xblk_num_blocks: _c_qnx4.uint32 | None = ...,
-            xblk_xtnts: __cs__.Array[qnx4_xtnt_t] | None = ...,
+            xblk_xtnts: __cs__.Array[_c_qnx4.qnx4_xtnt_t] | None = ...,
             xblk_signature: __cs__.CharArray | None = ...,
             xblk_first_xtnt: _c_qnx4.qnx4_xtnt_t | None = ...,
         ): ...
@@ -158,6 +154,7 @@ class _c_qnx4(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             RootDir: _c_qnx4.qnx4_inode_entry | None = ...,
             Inode: _c_qnx4.qnx4_inode_entry | None = ...,
             Boot: _c_qnx4.qnx4_inode_entry | None = ...,

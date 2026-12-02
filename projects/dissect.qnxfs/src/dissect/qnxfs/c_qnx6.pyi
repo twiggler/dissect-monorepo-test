@@ -42,6 +42,7 @@ class _c_qnx6(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             di_size: _c_qnx6.uint64 | None = ...,
             di_uid: _c_qnx6.uint32 | None = ...,
             di_gid: _c_qnx6.uint32 | None = ...,
@@ -67,6 +68,7 @@ class _c_qnx6(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             de_inode: _c_qnx6.uint32 | None = ...,
             de_size: _c_qnx6.uint8 | None = ...,
             de_fname: __cs__.CharArray | None = ...,
@@ -83,6 +85,7 @@ class _c_qnx6(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             de_inode: _c_qnx6.uint32 | None = ...,
             de_size: _c_qnx6.uint8 | None = ...,
             de_unknown: __cs__.CharArray | None = ...,
@@ -96,7 +99,7 @@ class _c_qnx6(__cs__.cstruct):
         lf_size: _c_qnx6.uint16
         lf_fname: __cs__.CharArray
         @overload
-        def __init__(self, lf_size: _c_qnx6.uint16 | None = ..., lf_fname: __cs__.CharArray | None = ...): ...
+        def __init__(self, /, lf_size: _c_qnx6.uint16 | None = ..., lf_fname: __cs__.CharArray | None = ...): ...
         @overload
         def __init__(self, fh: bytes | memoryview | bytearray | BinaryIO, /): ...
 
@@ -109,6 +112,7 @@ class _c_qnx6(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             size: _c_qnx6.uint64 | None = ...,
             ptr: __cs__.Array[_c_qnx6.uint32] | None = ...,
             levels: _c_qnx6.uint8 | None = ...,
@@ -141,6 +145,7 @@ class _c_qnx6(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             sb_magic: _c_qnx6.uint32 | None = ...,
             sb_checksum: _c_qnx6.uint32 | None = ...,
             sb_serial: _c_qnx6.uint64 | None = ...,
@@ -183,6 +188,7 @@ class _c_qnx6(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             sb_magic: _c_qnx6.uint32 | None = ...,
             sb_checksum: _c_qnx6.uint32 | None = ...,
             sb_serial: _c_qnx6.uint64 | None = ...,
