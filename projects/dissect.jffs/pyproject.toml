@@ -17,7 +17,7 @@ classifiers = [
   "Programming Language :: Python :: 3",
 ]
 dependencies = [
-    "dissect.cstruct>=4.dev,<5",
+    "dissect.cstruct>=5.0.dev,<6",
     "dissect.util>=3,<4",
 ]
 dynamic = ["version"]
@@ -29,7 +29,7 @@ repository = "https://github.com/fox-it/dissect.jffs"
 
 [project.optional-dependencies]
 dev = [
-    "dissect.cstruct>=4.0.dev,<5.0.dev",
+    "dissect.cstruct>=5.0.dev,<6.0.dev",
     "dissect.util>=3.0.dev,<4.0.dev",
 ]
 
@@ -116,6 +116,7 @@ strict = true
 
 [tool.ruff.lint.per-file-ignores]
 "tests/_docs/**" = ["INP001"]
+"**/*.pyi" = ["PYI042", "PYI047"]
 
 [tool.ruff.lint.isort]
 known-first-party = ["dissect.jffs"]
