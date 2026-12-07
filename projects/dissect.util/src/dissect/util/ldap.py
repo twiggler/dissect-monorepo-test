@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+# Sandbox scenario e: by a second author.
+
 import operator
 import re
 from enum import Enum
