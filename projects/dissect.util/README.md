@@ -61,3 +61,5 @@ Dissect is released as open source by Fox-IT (<https://www.fox-it.com>) part of 
 Developed by the Dissect Team (<dissect@fox-it.com>) and made available at <https://github.com/fox-it/dissect>.
 
 License terms: Apache License 2.0 (<https://www.apache.org/licenses/LICENSE-2.0>). For more information, see the LICENSE file.
+
+Sandbox scenario d: a root-level file.
