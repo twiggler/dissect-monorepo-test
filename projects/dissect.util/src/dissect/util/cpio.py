@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+# Sandbox scenario e: by the PR author.
+
 import stat
 import struct
 import tarfile
