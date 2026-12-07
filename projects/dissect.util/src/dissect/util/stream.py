@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+# Sandbox scenario d: alongside dropped and root-level files.
+
 import io
 import os
 import sys
