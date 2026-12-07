@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+# Sandbox scenario b: a change before main was merged in.
+
 import io
 import struct
 from typing import BinaryIO

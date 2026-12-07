@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+# Sandbox scenario b: a change after main was merged in.
+
 import struct
 import sys
 from typing import TYPE_CHECKING, Any
