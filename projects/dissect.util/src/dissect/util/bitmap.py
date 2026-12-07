@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+# Sandbox scenario a: a plain change.
+
 from typing import TYPE_CHECKING, TypeVar
 
 if TYPE_CHECKING:
