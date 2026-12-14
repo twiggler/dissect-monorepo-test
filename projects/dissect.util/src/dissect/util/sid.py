@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+# Sandbox scenario h: references to issues.
+
 import io
 import struct
 from typing import BinaryIO
